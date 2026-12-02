@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/Shrey1007/Devops5.git'
+                    url: 'https://github.com/Shrey1007/exper5.git'
             }
         }
 
